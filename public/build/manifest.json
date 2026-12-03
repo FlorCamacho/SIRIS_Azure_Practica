@@ -1,0 +1,219 @@
+{
+  "_chunk-QTnfLwEv.js": {
+    "file": "assets/chunk-QTnfLwEv.js",
+    "name": "chunk"
+  },
+  "resources/css/app.scss": {
+    "file": "assets/app-BbGYfbM4.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/css/app.scss",
+    "isEntry": true
+  },
+  "resources/css/estilos.css": {
+    "file": "assets/estilos-BCBRk0RY.css",
+    "name": "estilos",
+    "names": [
+      "estilos.css"
+    ],
+    "src": "resources/css/estilos.css",
+    "isEntry": true
+  },
+  "resources/css/my.css": {
+    "file": "assets/my-2P7rzbot.css",
+    "name": "my",
+    "names": [
+      "my.css"
+    ],
+    "src": "resources/css/my.css",
+    "isEntry": true
+  },
+  "resources/dist/assets/compiled/css/app-dark.css": {
+    "file": "assets/app-dark-JAXwk3cc.css",
+    "name": "app-dark",
+    "names": [
+      "app-dark.css"
+    ],
+    "src": "resources/dist/assets/compiled/css/app-dark.css",
+    "isEntry": true,
+    "assets": [
+      "assets/nunito-latin-300-normal-BgyrK4FO.woff2",
+      "assets/nunito-latin-300-normal--DpLxgpx.woff",
+      "assets/nunito-latin-400-normal-CZyQWxrc.woff2",
+      "assets/nunito-latin-400-normal-CBCmdKB7.woff",
+      "assets/nunito-latin-600-normal-D9kyXBl3.woff2",
+      "assets/nunito-latin-600-normal-BoeSE8Bi.woff",
+      "assets/nunito-latin-700-normal-Cd_mRJne.woff2",
+      "assets/nunito-latin-700-normal-DJeI51tZ.woff",
+      "assets/nunito-latin-800-normal-Dcje90FH.woff2",
+      "assets/nunito-latin-800-normal-Cy4nNE5-.woff"
+    ]
+  },
+  "resources/dist/assets/compiled/css/app.css": {
+    "file": "assets/app-B5XEqKcU.css",
+    "name": "app",
+    "names": [
+      "app.css"
+    ],
+    "src": "resources/dist/assets/compiled/css/app.css",
+    "isEntry": true,
+    "assets": [
+      "assets/bootstrap-icons-mSm7cUeB.woff2",
+      "assets/nunito-latin-300-normal-BgyrK4FO.woff2",
+      "assets/nunito-latin-300-normal--DpLxgpx.woff",
+      "assets/nunito-latin-400-normal-CZyQWxrc.woff2",
+      "assets/nunito-latin-400-normal-CBCmdKB7.woff",
+      "assets/nunito-latin-600-normal-D9kyXBl3.woff2",
+      "assets/nunito-latin-600-normal-BoeSE8Bi.woff",
+      "assets/nunito-latin-700-normal-Cd_mRJne.woff2",
+      "assets/nunito-latin-700-normal-DJeI51tZ.woff",
+      "assets/nunito-latin-800-normal-Dcje90FH.woff2",
+      "assets/nunito-latin-800-normal-Cy4nNE5-.woff"
+    ]
+  },
+  "resources/dist/assets/compiled/css/auth.css": {
+    "file": "assets/auth-CelE3GH9.css",
+    "name": "auth",
+    "names": [
+      "auth.css"
+    ],
+    "src": "resources/dist/assets/compiled/css/auth.css",
+    "isEntry": true
+  },
+  "resources/dist/assets/compiled/css/fonts/Iconly---Bold.ttf": {
+    "file": "assets/Iconly---Bold-DKXWv6ob.ttf",
+    "src": "resources/dist/assets/compiled/css/fonts/Iconly---Bold.ttf"
+  },
+  "resources/dist/assets/compiled/css/fonts/Iconly---Bold.woff": {
+    "file": "assets/Iconly---Bold-BeUThTfl.woff",
+    "src": "resources/dist/assets/compiled/css/fonts/Iconly---Bold.woff"
+  },
+  "resources/dist/assets/compiled/css/fonts/bootstrap-icons.woff2": {
+    "file": "assets/bootstrap-icons-mSm7cUeB.woff2",
+    "src": "resources/dist/assets/compiled/css/fonts/bootstrap-icons.woff2"
+  },
+  "resources/dist/assets/compiled/css/fonts/nunito-latin-300-normal.woff": {
+    "file": "assets/nunito-latin-300-normal--DpLxgpx.woff",
+    "src": "resources/dist/assets/compiled/css/fonts/nunito-latin-300-normal.woff"
+  },
+  "resources/dist/assets/compiled/css/fonts/nunito-latin-300-normal.woff2": {
+    "file": "assets/nunito-latin-300-normal-BgyrK4FO.woff2",
+    "src": "resources/dist/assets/compiled/css/fonts/nunito-latin-300-normal.woff2"
+  },
+  "resources/dist/assets/compiled/css/fonts/nunito-latin-400-normal.woff": {
+    "file": "assets/nunito-latin-400-normal-CBCmdKB7.woff",
+    "src": "resources/dist/assets/compiled/css/fonts/nunito-latin-400-normal.woff"
+  },
+  "resources/dist/assets/compiled/css/fonts/nunito-latin-400-normal.woff2": {
+    "file": "assets/nunito-latin-400-normal-CZyQWxrc.woff2",
+    "src": "resources/dist/assets/compiled/css/fonts/nunito-latin-400-normal.woff2"
+  },
+  "resources/dist/assets/compiled/css/fonts/nunito-latin-600-normal.woff": {
+    "file": "assets/nunito-latin-600-normal-BoeSE8Bi.woff",
+    "src": "resources/dist/assets/compiled/css/fonts/nunito-latin-600-normal.woff"
+  },
+  "resources/dist/assets/compiled/css/fonts/nunito-latin-600-normal.woff2": {
+    "file": "assets/nunito-latin-600-normal-D9kyXBl3.woff2",
+    "src": "resources/dist/assets/compiled/css/fonts/nunito-latin-600-normal.woff2"
+  },
+  "resources/dist/assets/compiled/css/fonts/nunito-latin-700-normal.woff": {
+    "file": "assets/nunito-latin-700-normal-DJeI51tZ.woff",
+    "src": "resources/dist/assets/compiled/css/fonts/nunito-latin-700-normal.woff"
+  },
+  "resources/dist/assets/compiled/css/fonts/nunito-latin-700-normal.woff2": {
+    "file": "assets/nunito-latin-700-normal-Cd_mRJne.woff2",
+    "src": "resources/dist/assets/compiled/css/fonts/nunito-latin-700-normal.woff2"
+  },
+  "resources/dist/assets/compiled/css/fonts/nunito-latin-800-normal.woff": {
+    "file": "assets/nunito-latin-800-normal-Cy4nNE5-.woff",
+    "src": "resources/dist/assets/compiled/css/fonts/nunito-latin-800-normal.woff"
+  },
+  "resources/dist/assets/compiled/css/fonts/nunito-latin-800-normal.woff2": {
+    "file": "assets/nunito-latin-800-normal-Dcje90FH.woff2",
+    "src": "resources/dist/assets/compiled/css/fonts/nunito-latin-800-normal.woff2"
+  },
+  "resources/dist/assets/compiled/css/iconly.css": {
+    "file": "assets/iconly-cW5rOTw5.css",
+    "name": "iconly",
+    "names": [
+      "iconly.css"
+    ],
+    "src": "resources/dist/assets/compiled/css/iconly.css",
+    "isEntry": true,
+    "assets": [
+      "assets/Iconly---Bold-DKXWv6ob.ttf",
+      "assets/Iconly---Bold-BeUThTfl.woff"
+    ]
+  },
+  "resources/dist/assets/compiled/js/app.js": {
+    "file": "assets/app-CmCswRFl.js",
+    "name": "app",
+    "src": "resources/dist/assets/compiled/js/app.js",
+    "isEntry": true
+  },
+  "resources/dist/assets/extensions/choices.js/public/assets/scripts/choices.js": {
+    "file": "assets/choices-7VrMcLhu.js",
+    "name": "choices",
+    "src": "resources/dist/assets/extensions/choices.js/public/assets/scripts/choices.js",
+    "isEntry": true,
+    "imports": [
+      "_chunk-QTnfLwEv.js"
+    ]
+  },
+  "resources/dist/assets/extensions/choices.js/public/assets/styles/choices.css": {
+    "file": "assets/choices-Dl4w-Qx9.css",
+    "name": "choices",
+    "names": [
+      "choices.css"
+    ],
+    "src": "resources/dist/assets/extensions/choices.js/public/assets/styles/choices.css",
+    "isEntry": true
+  },
+  "resources/dist/assets/extensions/jquery/jquery.min.js": {
+    "file": "assets/jquery.min-CIj9Cvco.js",
+    "name": "jquery.min",
+    "src": "resources/dist/assets/extensions/jquery/jquery.min.js",
+    "isEntry": true,
+    "imports": [
+      "_chunk-QTnfLwEv.js"
+    ]
+  },
+  "resources/dist/assets/extensions/perfect-scrollbar/perfect-scrollbar.min.js": {
+    "file": "assets/perfect-scrollbar.min-BR3TwJDt.js",
+    "name": "perfect-scrollbar.min",
+    "src": "resources/dist/assets/extensions/perfect-scrollbar/perfect-scrollbar.min.js",
+    "isEntry": true,
+    "imports": [
+      "_chunk-QTnfLwEv.js"
+    ]
+  },
+  "resources/dist/assets/static/js/components/dark.js": {
+    "file": "assets/dark-Cffwq__L.js",
+    "name": "dark",
+    "src": "resources/dist/assets/static/js/components/dark.js",
+    "isEntry": true
+  },
+  "resources/dist/assets/static/js/initTheme.js": {
+    "file": "assets/initTheme-5t1se61_.js",
+    "name": "initTheme",
+    "src": "resources/dist/assets/static/js/initTheme.js",
+    "isEntry": true
+  },
+  "resources/dist/assets/static/js/pages/form-element-select.js": {
+    "file": "assets/form-element-select-B3vZBceX.js",
+    "name": "form-element-select",
+    "src": "resources/dist/assets/static/js/pages/form-element-select.js",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-BELSbYr7.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true,
+    "imports": [
+      "_chunk-QTnfLwEv.js"
+    ]
+  }
+}

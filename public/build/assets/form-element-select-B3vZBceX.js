@@ -1,0 +1,1 @@
+var e=document.querySelectorAll(`.choices`);for(let t=0;t<e.length;t++)e[t].classList.contains(`multiple-remove`)?new Choices(e[t],{delimiter:`,`,editItems:!0,maxItemCount:-1,removeItemButton:!0}):new Choices(e[t]);
